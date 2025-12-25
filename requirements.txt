@@ -1,0 +1,10 @@
+# Portfolio Strategy Tool - Dependencies
+pandas>=2.0.0
+openpyxl>=3.1.0  # For reading Excel files
+yfinance>=0.2.30
+numpy>=1.24.0
+
+# Dashboard dependencies
+streamlit>=1.28.0
+plotly>=5.18.0
+
